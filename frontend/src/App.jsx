@@ -11,7 +11,7 @@ function App() {
   const fetchProducts = async (query = '') => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/products?search=${encodeURIComponent(query)}`
+        `${import.meta.env.VITE_API_URL}/api/products?search=${encodeURIComponent(query)}`
       );
       const data = await response.json();
       setProducts(data);
@@ -30,7 +30,7 @@ function App() {
   <div className="container">
     <header>
       <div className="brand-header">
-      <img src="http://localhost:5000/uploads/zf_perfume_logo.svg" alt="Z&F Logo" className="site-logo"   />
+      <img src={`${import.meta.env.VITE_API_URL}/uploads/zf_perfume_logo.svg`} alt="Z&F Logo" className="site-logo"   />
       <div className="brand-text">
         <h2 className="brand-name">Z&F Perfume</h2>
         <p className="brand-subtitle">- Collection -</p>

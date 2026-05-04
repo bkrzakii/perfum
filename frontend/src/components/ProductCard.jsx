@@ -59,7 +59,7 @@ function ProductCard({ product, activeFilter }) {
     <div className="perfume-card" style={{ cursor: "pointer" }}>
       <div className="perfume-image-box">
         <img
-          src={`http://localhost:5000${product.image}`}
+          src={`${import.meta.env.VITE_API_URL}${product.image}`}
           alt={product.name}
           className="perfume-image"
           loading="lazy"
