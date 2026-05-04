@@ -10,7 +10,7 @@ const {
 } = require('../controllers/productsController');
 
 const uploadsDir =
-  process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, '..', 'uploads');
+  process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, '..', 'storage', 'uploads');
 
 if (!fs.existsSync(uploadsDir)) {
   fs.mkdirSync(uploadsDir, { recursive: true });
