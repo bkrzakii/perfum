@@ -15,7 +15,7 @@ const fragranticaLinks = {
 
   // DIOR
   'sauvage dior': 'https://www.fragrantica.fr/parfum/Dior/Sauvage-27894.html',
-  'sauvage elixir dior': 'https://www.fragrantica.fr/parfum/Dior/Sauvage-Elixir-76070.html',
+  'sauvage elixir dior': 'https://www.fragrantica.fr/parfum/Dior/Sauvage-Elixir-68415.html',
   'sauvage parfum dior': 'https://www.fragrantica.fr/parfum/Dior/Sauvage-Parfum-62364.html',
   'miss dior blooming bouquet': 'https://www.fragrantica.fr/parfum/Dior/Miss-Dior-Blooming-Bouquet-17519.html',
   'j adore dior': 'https://www.fragrantica.fr/parfum/Dior/J-adore-335.html',
@@ -88,7 +88,7 @@ const fragranticaLinks = {
   'aventus creed': 'https://www.fragrantica.fr/parfum/Creed/Aventus-17738.html',
   'green irish tweed creed': 'https://www.fragrantica.fr/parfum/Creed/Green-Irish-Tweed-289.html',
   'silver mountain water creed': 'https://www.fragrantica.fr/parfum/Creed/Silver-Mountain-Water-7052.html',
-  'love in white creed': 'https://www.fragrantica.fr/parfum/Creed/Love-in-White-3494.html',
+  'love in white creed': 'https://www.fragrantica.fr/parfum/Creed/Love-in-White-4262.html',
 
   // MAISON MARGIELA
   'replica jazz club margiela': 'https://www.fragrantica.fr/parfum/Maison-Margiela/Replica-Jazz-Club-27648.html',
@@ -122,7 +122,7 @@ const fragranticaLinks = {
   'azzaro chrome': 'https://www.fragrantica.fr/parfum/Azzaro/Chrome-396.html',
   'azzaro wanted': 'https://www.fragrantica.fr/parfum/Azzaro/Azzaro-Wanted-38201.html',
   'azzaro wanted by night': 'https://www.fragrantica.fr/parfum/Azzaro/Wanted-by-Night-55002.html',
-  'most wanted azzaro': 'https://www.fragrantica.com/perfume/Azzaro/Most-Wanted-Parfum-90447.html',
+  'most wanted azzaro': 'https://www.fragrantica.com/perfume/Azzaro/The-Most-Wanted-Parfum-73664.html',
   'azzaro pour homme': 'https://www.fragrantica.com/perfume/Azzaro/Azzaro-pour-Homme-829.html',
 
   // NARCISO RODRIGUEZ
