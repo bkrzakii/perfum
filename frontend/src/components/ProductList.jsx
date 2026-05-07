@@ -30,18 +30,21 @@ function ProductList({ products, search, setSearch }) {
       return true;
     })
     .sort((a, b) => {
-      const categoryOrder = {
-        Male: 1,
-        Female: 2,
-        Both: 3
-      };
+    if (activeFilter === 'All') {
+      return a.name.localeCompare(b.name);
+    }
 
-      if (activeFilter === 'All') {
-        return categoryOrder[getCategory(a)] - categoryOrder[getCategory(b)];
-      }
+    const categoryOrder = {
+      Male: 1,
+      Female: 2,
+      Both: 3
+    };
 
-      return 0;
-    });
+    const categoryDiff = categoryOrder[getCategory(a)] - categoryOrder[getCategory(b)];
+    if (categoryDiff !== 0) return categoryDiff;
+
+    return a.name.localeCompare(b.name);
+  });
 
   return (
     <div>
